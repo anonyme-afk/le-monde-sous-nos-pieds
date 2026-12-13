@@ -9,3 +9,6 @@ tools/pwtest/
 # Sorties de rendu intermédiaires
 LE_MONDE_SOUS_NOS_PIEDS/build/
 LE_MONDE_SOUS_NOS_PIEDS/exports/*.mkv
+__pycache__/
+LE_MONDE_SOUS_NOS_PIEDS/_chartest.html
+LE_MONDE_SOUS_NOS_PIEDS/_bgtest.html

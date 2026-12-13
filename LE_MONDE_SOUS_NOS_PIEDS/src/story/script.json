@@ -1,0 +1,3305 @@
+{
+ "title": "Le Monde Sous Nos Pieds",
+ "lines": [
+  {
+   "id": "NAR_0001",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Hambourg, 1889. Le fleuve Elbe roule encore sa brume vers la mer.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "NAR_0002",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Sur les quais, les grues dorment debout, et les navires rêvent d'horizons.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ELI_0003",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Plus haut. Encore un peu plus haut.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0004",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Si je lâche maintenant, ça tombe dans l'eau et je perds la journée.",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0005",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Et peut-être aussi mon poste d'apprenti. Mais ça, c'est un détail.",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0006",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Le filet remonta lentement, chargé de vase, de cordages et d'une étrange lueur.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ELI_0007",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Attends... qu'est-ce que c'est que ça ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0008",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Ce n'est pas une pierre. Ça brille comme une braise froide.",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0009",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Ça pèse trois fois plus que ça devrait, et pourtant c'est léger.",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0010",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Le professeur va vouloir le voir. Il va vouloir le voir avant tout le monde.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0011",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Elias serra le fragment contre sa veste, et la brume de Hambourg parut s'écarter d'un pas.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "NAR_0012",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Le laboratoire sentait l'huile, la poussière et le génie un peu rancuni.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "VIK_0013",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Pose-le sur la table. Doucement. Ce n'est pas un pain.",
+   "emotion": "angry",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0014",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Il est chaud, professeur. Il est chaud alors que l'eau est glaciale.",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0015",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Évidemment qu'il est chaud. Tout ce qui vit est chaud.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0016",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Regarde. Regarde la gravure. Ce n'est pas une pierre, Elias. C'est une serrure.",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0017",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Une serrure ? Pour quelle porte ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0018",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Pour la seule porte qui compte : celle sous nos pieds.",
+   "emotion": "mysterious",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0019",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Vingt ans que je la cherche. Vingt ans qu'on me rit au nez, qu'on m'appelle le vieux fou du port.",
+   "emotion": "sad",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0020",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Ils riront moins quand je ramènerai la preuve.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0021",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Et... on la ramène, la preuve ?",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0022",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Nous partons à l'aube. Tu as six heures pour dormir et six heures pour t'en vouloir.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0023",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Six heures pour dormir, alors. J'en prends trois.",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0024",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Fais ce que tu veux. Mais demain, tu portes les caisses.",
+   "emotion": "angry",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0025",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Cette nuit-là, dans le laboratoire, la bobine de cuivre tourna encore toute seule.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "NAR_0026",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "La vieille bibliothèque du port gardait des livres qu'aucune main n'avait ouverts depuis un siècle.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ANN_0027",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Vous êtes en retard de quatre-vingt-dix-neuf ans, professeur.",
+   "emotion": "neutral",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0028",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Lindqvist. Toujours aussi charmante.",
+   "emotion": "angry",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0029",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Toujours aussi exacte. La carte que vous cherchez est ici. J'ai passé trois nuits dessus.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0030",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Vous l'avez trouvée ?",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0031",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "J'ai trouvé ce qu'elle décrit. C'est différent. Il y a un glacier, une faille, et trois mots qui reviennent.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0032",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "« Sous nos pieds ». Ce n'est pas une légende de marin, Elias. C'est une entrée.",
+   "emotion": "mysterious",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0033",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Je le savais. Je le savais depuis le premier jour.",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0034",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Vous saviez le premier jour. Moi j'ai les preuves du troisième. C'est mieux.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0035",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Pourquoi vous venez avec nous ? Vous n'avez pas l'air d'aimer les aventures.",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0036",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Je n'aime pas les aventures. J'aime les cartes qui mentent, et elles ne mentent jamais deux fois de la même façon.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0037",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Nous partirons avec ou sans votre approbation, mademoiselle.",
+   "emotion": "angry",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0038",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Bien sûr. Mais vous partirez avec mes bottes, et c'est ça qui vous sauvera la vie.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0039",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "La bibliothécaire éteignit les chandelles. La carte, elle, continuait de luire.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "NAR_0040",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Au matin, le Vaele attendait au quai, chargé de caisses, de cordes et d'une inquiétude ancienne.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "SOR_0041",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Le bateau s'appelle Vaele. Il veut dire la vigie. Ne le lui manquez pas de respect.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0042",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Capitaine, nous payons pour le passage jusqu'à la côte. Le reste ne vous regarde pas.",
+   "emotion": "angry",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0043",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Tout ce qui monte sur mon pont me regarde, professeur. Même ce que je ne comprends pas.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0044",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Capitaine... vous êtes déjà allé si loin, au nord ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0045",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Je suis allé quelque part, gamin. Revenir, ça a été le plus dur.",
+   "emotion": "mysterious",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0046",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Il y a des courants étranges dans cette mer. Vos cartes le disent aussi.",
+   "emotion": "neutral",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0047",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Les cartes disent ce qu'on a osé écrire. La mer, elle, écrit tous les jours.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0048",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "On reviendra, capitaine ?",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0049",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "On reviendra. Ou on ira ailleurs. Les deux sont des voyages.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0050",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Le Vaele quitta le port avec la marée, et Hambourg rétrécit derrière lui comme un souvenir.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "NAR_0051",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Trois jours plus tard, le ciel se retourna comme un drap.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "SOR_0052",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Tout le monde en bas ! Professeur, votre boîte, elle flotte ?",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0053",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Ma boîte contient vingt ans de ma vie !",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0054",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Professeur, la boîte ! Elle glisse !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0055",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Elias, tiens la corde ! Ne regarde pas la vague !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0056",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Je ne la regarde pas ! Je la sens, c'est déjà assez !",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0057",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Accroche-toi à ce que tu aimes, gamin, et laisse le reste partir !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0058",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "La vague passa. Le mât se plia. Le Vaele, lui, ne rompit pas.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "SOR_0059",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "On entre à Vik. Le port est petit, mais il tient encore debout.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0060",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "On a perdu une caisse. La plus lourde.",
+   "emotion": "sad",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0061",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Une caisse. Pas la boîte. Une caisse, ça se remplace.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0062",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Non, professeur. Pas celle-là. Celle-là contenait vos cartes.",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0063",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "...Mes gravures. Mes relevés. Vingt ans de papier.",
+   "emotion": "sad",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0064",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "J'ai les copies. Trois nuits, professeur. Vous vous souvenez ?",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0065",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Le village islandais les accueillit avec des lanternes, du silence et de la soupe chaude.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "SOR_0066",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Ici, on ne demande pas ce qu'on cherche. On demande ce qu'on laisse derrière soi.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0067",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Et vous, qu'est-ce que vous avez laissé ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0068",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Une promesse que je n'ai pas tenue. Je finirai bien par la tenir.",
+   "emotion": "mysterious",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0069",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Capitaine... cette promesse, elle est au nord ?",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0070",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Elle est en dessous. Et elle m'attend depuis longtemps.",
+   "emotion": "mysterious",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0071",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Les montagnes se dressaient derrière Vik comme des vieillards patients.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ANN_0072",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "La faille est à trois kilomètres, derrière cette crête. La carte dit qu'elle respire.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0073",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Une faille qui respire ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0074",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Toutes les failles respirent, Elias. C'est l'air qui descend qui nous intéresse.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0075",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Le fragment est froid depuis hier. Il sait qu'il rentre chez lui.",
+   "emotion": "mysterious",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0076",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Le glacier ne pardonne pas l'orgueil. Marchez où je marche.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0077",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Capitaine, vous avez déjà passé cette crevasse ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0078",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Une fois. J'avais ton âge, et j'étais plus bête.",
+   "emotion": "mysterious",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0079",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Attention ! La neige blanchit, elle est pourrie !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0080",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Vous m'avez attrapé par le col.",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0081",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Je t'ai attrapé par le manteau. Tu tomberas plus vite que lui.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0082",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "La fissure s'ouvrit dans la glace, bleue, énorme, comme une bouche arrondie par l'étonnement.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "VIK_0083",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Là. Regardez. Ce n'est pas de la glace, c'est une porte.",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0084",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "C'est une entrée. Ce n'est pas la même chose que sortir.",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0085",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "On repartira par où ? ",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0086",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "On repartira. C'est tout ce que le capitaine promet.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0087",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "La corde. On descend maintenant.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0088",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Sous la glace, le monde changea de règles.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ELI_0089",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "C'est grand. C'est trop grand. Ma lampe ne fait que trois mètres.",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0090",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "C'est normal. La lumière a peu d'ambition.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0091",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Écoutez. Vous entendez ? Ce n'est pas un écho. Un écho revient plus faible.",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0092",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "...Il revient plus fort.",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0093",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Reste près de moi, gamin. Et ne tire pas sur la corde.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0094",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Regardez le sol. Des traces. Quelqu'un est passé ici. Quelque chose est passé ici.",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0095",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Des traces de pieds ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0096",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Des traces de pieds qui n'ont que trois doigts, Elias.",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0097",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Trois doigts, et une démarche de bipède. C'est une créature intelligente.",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0098",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Ou une créature qui aime bien marcher. Restons humbles, professeur.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0099",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Une goutte tomba de la voûte, et le son mit longtemps, très longtemps, à revenir.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "NAR_0100",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Puis la galerie s'ouvrit, et personne n'osa dire un mot pendant dix secondes.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ELI_0101",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "C'est... c'est une église ?",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0102",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "C'est mieux qu'une église. C'est une ville qui a poussé comme un jardin.",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0103",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Le fragment ! Regardez-le ! Il chante !",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0104",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Ce n'est pas un chant. C'est quelqu'un qui parle très lentement.",
+   "emotion": "mysterious",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0105",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Qui ?",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0106",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Le monde. Ce monde-là. Il nous a sentis arriver.",
+   "emotion": "mysterious",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0107",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Vingt ans. Vingt ans, et c'est là. C'est là depuis toujours.",
+   "emotion": "sad",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0108",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Professeur... vous pleurez ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0109",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Je regarde, Elias. C'est la même chose.",
+   "emotion": "sad",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0110",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Le cœur de cristal bat. Il bat exactement comme un cœur.",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0111",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Ne le touchez pas. On ne touche pas un cœur qui dort.",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0112",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Le cœur de cristal pulsait, et à chaque pulsation, l'eau du lac répondait une note plus basse.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ELI_0113",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Il y a une inscription, sous le cœur. Ce sont des mots ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0114",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "C'est une écriture. Et elle ressemble à celle de la carte.",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0115",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Laissez-moi voir. Laissez-moi voir !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0116",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Plus loin, la roche se couvrit de mousse, et la mousse de chaleur.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ELI_0117",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Il y a des fougères. Des fougères grosses comme des maisons.",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0118",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Restez sur le sentier. La lumière attire, la lumière ment parfois.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0119",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Écartez-vous !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0120",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "C'est quoi, ça ?!",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0121",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Ne cours pas. Marche à reculons. Lentement.",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0122",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Gamin, attrape cette liane. Maintenant !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0123",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Il m'a frôlé ! Il m'a frôlé le bras !",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0124",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "On ne frôle pas une bête, Elias. On lui échappe. C'est déjà beaucoup.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0125",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Regardez sa patte. Elle a peur de nous aussi. Elle protège quelque chose.",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0126",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Elle protège le passage. Ce qui protège mène quelque part.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0127",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Elle est partie ?",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0128",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Elle est partie. Ne la remercie pas, elle reviendrait.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0129",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Elias... ton bras. Tu saignes ?",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0130",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Non. Je... je tremble, c'est tout.",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0131",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Alors tremble. C'est un bon signe. Ça veut dire que tu es encore vivant.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0132",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Après la jungle, tout devint calme, et le calme fut presque plus inquiétant.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ELI_0133",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "On dirait que les champignons respirent.",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0134",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "C'est de la phosphorescence. C'est beau et c'est chimique.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0135",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Ça peut être les deux.",
+   "emotion": "happy",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0136",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "...Oui. Ça peut être les deux.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0137",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Il y a un lac. Et au milieu du lac, une passerelle.",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0138",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Ne touchez pas l'eau. Elle est trop calme.",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0139",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Capitaine, vous avez peur ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0140",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "J'ai peur de la chose qui a rendu l'eau si calme. C'est différent.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0141",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Elias. Si on ne remonte pas... vous écrirez ce qu'on a vu ?",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0142",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "On remontera. Et on écrira ensemble.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0143",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Je voulais entendre ça.",
+   "emotion": "happy",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0144",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "La passerelle est vieille. Elle tiendra si vous ne sautez pas.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0145",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Alors personne ne saute.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0146",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "L'eau reflétait un ciel qui n'existait pas, et personne n'osa le dire tout haut.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "NAR_0147",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Le lac s'élargit. Puis le lac devint une mer, et la mer devint une horreur majestueuse.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ELI_0148",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "C'est un océan. Sous nos pieds, il y a un océan.",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0149",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Il y a des coquillages dans la pierre. Ce paysage a été un rivage. Il y a très longtemps.",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0150",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Des millions d'années. Et une clé de métal qui chante à mon poignet.",
+   "emotion": "mysterious",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0151",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Regardez les falaises. Les escaliers sont taillés. Ce n'est pas naturel.",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0152",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Ils sont montés par là. Les gens de la carte. Ils sont montés par là.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0153",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Elias, si tu as raison, il y a quelqu'un vivant en haut.",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0154",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "J'espère. J'espère vraiment.",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0155",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Ramez. Et regardez l'eau, pas la falaise.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0156",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Pourquoi l'eau ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0157",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Parce que ce qui vit dans l'eau nous regarde aussi.",
+   "emotion": "mysterious",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0158",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "La barque les porta sur l'eau noire, et les falaises grandirent jusqu'à manger le ciel de pierre.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "NAR_0159",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Un an plus tard, à Hambourg, la pluie nettoyait encore les vitres du laboratoire.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ELI_0160",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Professeur, la bobine tremble encore.",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0161",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Elle tremble parce qu'elle se souvient. Les machines ont de la mémoire, Elias.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0162",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "J'ai fini la carte. La vraie. Celle qu'on peut montrer.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0163",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Et la clé ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0164",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Elle est là. Sur l'étagère. Elle attend qu'on la mérite.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0165",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Et Soren ?",
+   "emotion": "sad",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0166",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Soren est revenu par la mer, comme il l'avait promis. Il est arrivé hier soir.",
+   "emotion": "happy",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0167",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Il va bien ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0168",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Il porte encore son vieux manteau. Et il parle comme s'il n'était jamais parti.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0169",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Elias. J'ai une faveur à te demander.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0170",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Tout ce que vous voulez, professeur.",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0171",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Appelle-moi Viktor. Le professeur a fini son cours.",
+   "emotion": "sad",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0172",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Dehors, le port s'étirait sous la brume. Sous nos pieds, quelque chose respirait toujours.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "NAR_0173",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Et Elias savait maintenant que le monde ne se termine pas là où s'arrête la lumière.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "NAR_0174",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Il commence exactement là.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "NAR_0175",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "La cité était là, accrochée à la paroi, lumineuse et muette.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ELI_0176",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Il y a du monde. Des silhouettes. Et elles nous regardent.",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0177",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Ne bougez pas. Ne dites rien. Laissez-moi faire.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0178",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Professeur. Ils ont des lances.",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0179",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Et nous, nous avons un gamin, un savant et une carte. Restez derrière moi.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0180",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "On vient en paix ! On ne veut rien prendre !",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0181",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Elias, tais-toi. Je suis le professeur. C'est moi qui parle.",
+   "emotion": "angry",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0182",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Non. C'est lui qui a raison, et vous le savez.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0183",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "La clé. Donnez-moi la clé. Elle m'appartient.",
+   "emotion": "angry",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0184",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Elle ne vous appartient pas. Elle nous a appelés, professeur. Nous tous.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0185",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "La foule s'écarta. Une vieille voix, très douce, très ancienne, monta du sol.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ANN_0186",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Elle parle. Elle parle notre langue, ou presque.",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0187",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Elle dit... elle dit « encore une clé ».",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0188",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Encore une clé ? Il y en a d'autres ?",
+   "emotion": "curious",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0189",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Professeur, il y a des choses qui ne se prennent pas. Elles se demandent.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0190",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Je ne prends rien. Je prouve. C'est différent.",
+   "emotion": "angry",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0191",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "C'est différent pour vous. Pour eux, c'est la même main.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0192",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Viktor avança d'un pas. La clé dans sa main brillait comme une promesse, ou comme un piège.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "NAR_0193",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "La clé tourna. Et le sol se souvint qu'il était un volcan.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ELI_0194",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Le sol tremble ! Le sol tremble vraiment !",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0195",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Ce n'est pas un tremblement, c'est un réveil ! La lave monte !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0196",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Je ne voulais pas ça ! Je voulais prouver que j'avais raison !",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0197",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Vous avez prouvé, professeur. Maintenant courez !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0198",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Les tunnels ! Par où ? Le pont s'effondre !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0199",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "À gauche ! La carte dit qu'il respire vers l'ouest !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0200",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Gamin, prends la vieille ! Anna, prends le professeur et ne le lâche pas !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0201",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Et vous ?!",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0202",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Je ferme la marche. C'est mon métier depuis quarante ans.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0203",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Capitaine !",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0204",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Cours, gamin. Cours et ne me remercie pas maintenant.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0205",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Une colonne de feu s'éleva dans la cathédrale, et les cristaux chantèrent une note de verre cassé.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ANN_0206",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Le tunnel ! Là ! La porte de pierre !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0207",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Elle est fermée ! Elle est fermée !",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0208",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "La clé ! Utilisez la clé !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0209",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Elle... elle obéit. Elle obéit à autre chose qu'à moi.",
+   "emotion": "awe",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0210",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "Le tunnel était étroit, chaud, et il montait comme une prière.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ELI_0211",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Capitaine ! Capitaine, répondez !",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0212",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Je suis là, gamin. Je suis toujours là.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0213",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "Il y a de la lumière devant ! De la vraie lumière !",
+   "emotion": "happy",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0214",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Je tiens. Je tiens. Je ne vous lâcherai pas.",
+   "emotion": "determined",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0215",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Professeur, la roche ! Elle tombe !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0216",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "Elias ! Passe devant ! Cours !",
+   "emotion": "urgent",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0217",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Pas sans vous !",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0218",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Va, gamin. Et quand tu seras dehors, ne te retourne pas tout de suite.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0219",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Capitaine...",
+   "emotion": "sad",
+   "pause": 0.45
+  },
+  {
+   "id": "SOR_0220",
+   "char": "soren",
+   "speaker": "SOREN",
+   "text": "Je tiens ma promesse. Je la tiens enfin.",
+   "emotion": "calm",
+   "pause": 0.45
+  },
+  {
+   "id": "NAR_0221",
+   "char": "narrateur",
+   "speaker": "NARRATEUR",
+   "text": "La sortie s'ouvrit sur le vent d'Islande, glacé, vivant, immense.",
+   "emotion": "mysterious",
+   "pause": 0.6
+  },
+  {
+   "id": "ELI_0222",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Anna ! Professeur !",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0223",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "On est là. On est là, Elias.",
+   "emotion": "worried",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0224",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Soren ?",
+   "emotion": "afraid",
+   "pause": 0.45
+  },
+  {
+   "id": "ANN_0225",
+   "char": "anna",
+   "speaker": "ANNA",
+   "text": "...La neige couvre ses traces. On attendra demain.",
+   "emotion": "sad",
+   "pause": 0.45
+  },
+  {
+   "id": "VIK_0226",
+   "char": "viktor",
+   "speaker": "VIKTOR",
+   "text": "C'est moi. C'est ma faute. Tout ça, c'est moi.",
+   "emotion": "sad",
+   "pause": 0.45
+  },
+  {
+   "id": "ELI_0227",
+   "char": "elias",
+   "speaker": "ELIAS",
+   "text": "Non. C'est nous. Et on va remonter ce qu'on a vu.",
+   "emotion": "determined",
+   "pause": 0.45
+  }
+ ],
+ "sequences": [
+  {
+   "id": "S1",
+   "title": "Le port de Hambourg",
+   "act": 1,
+   "bg": "port_hamburg",
+   "cast": [
+    "elias"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0001"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 9,
+     "note": "brume sur le port, grues endormies"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0002"
+    },
+    {
+     "kind": "beat",
+     "beat": "action",
+     "seconds": 6,
+     "note": "Elias court sur le quai, casquette à la main"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0003"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0004"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0005"
+    },
+    {
+     "kind": "beat",
+     "beat": "action",
+     "seconds": 7,
+     "note": "le filet est remonté, lourd et fumant"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0006"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0007"
+    },
+    {
+     "kind": "beat",
+     "beat": "detail",
+     "seconds": 5,
+     "note": "gros plan sur le fragment lumineux"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0008"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0009"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 8,
+     "note": "le port au lever du soleil"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0010"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0011"
+    },
+    {
+     "kind": "beat",
+     "beat": "action",
+     "seconds": 8,
+     "note": "Elias traverse les quais en courant, entre les cordages"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "Le laboratoire du professeur",
+   "act": 1,
+   "bg": "labo",
+   "cast": [
+    "elias",
+    "viktor"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0012"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 8,
+     "note": "intérieur du laboratoire, bobines qui tournent"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0013"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0014"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0015"
+    },
+    {
+     "kind": "beat",
+     "beat": "detail",
+     "seconds": 7,
+     "note": "Viktor examine le fragment à la loupe"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0016"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0017"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0018"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 10,
+     "note": "Viktor devant ses cartes, obsession manifester"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0019"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0020"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0021"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0022"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0023"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0024"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0025"
+    },
+    {
+     "kind": "beat",
+     "beat": "detail",
+     "seconds": 6,
+     "note": "la bobine tourne seule dans la nuit"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "La bibliothèque ancienne",
+   "act": 1,
+   "bg": "bibliotheque",
+   "cast": [
+    "elias",
+    "viktor",
+    "anna"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0026"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 9,
+     "note": "allée de la bibliothèque, poussière dans la lumière"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0027"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0028"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0029"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0030"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0031"
+    },
+    {
+     "kind": "beat",
+     "beat": "detail",
+     "seconds": 6,
+     "note": "la carte au chandelier"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0032"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0033"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0034"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0035"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0036"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0037"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0038"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0039"
+    },
+    {
+     "kind": "beat",
+     "beat": "detail",
+     "seconds": 7,
+     "note": "la carte brille dans le noir"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "title": "Le départ du navire",
+   "act": 1,
+   "bg": "port_hamburg",
+   "cast": [
+    "elias",
+    "anna",
+    "soren"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0040"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 10,
+     "note": "le navire au quai, voiles repliées"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0041"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0042"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0043"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0044"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0045"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0046"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0047"
+    },
+    {
+     "kind": "beat",
+     "beat": "action",
+     "seconds": 8,
+     "note": "départ du navire, cordages, voiles qui se gonflent"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0048"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0049"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0050"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 10,
+     "note": "Hambourg s'éloigne, eau qui file le long de la coque"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "title": "La tempête et le village",
+   "act": 1,
+   "bg": "port_hamburg",
+   "cast": [
+    "elias",
+    "viktor",
+    "anna",
+    "soren"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0051"
+    },
+    {
+     "kind": "beat",
+     "beat": "storm",
+     "seconds": 10,
+     "note": "mer démontée, pluie, mât qui plie"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0052"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0053"
+    },
+    {
+     "kind": "beat",
+     "beat": "storm",
+     "seconds": 8,
+     "note": "la boîte glisse sur le pont"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0054"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0055"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0056"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0057"
+    },
+    {
+     "kind": "beat",
+     "beat": "storm",
+     "seconds": 9,
+     "note": "la vague passe, le mât se plie"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0058"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0059"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0060"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0061"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0062"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0063"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0064"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 10,
+     "note": "arrivée au village islandais, lanternes dans la neige"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0065"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0066"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0067"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0068"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0069"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0070"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 8,
+     "note": "feu de bois, neige, village endormi"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "title": "Les montagnes et le glacier",
+   "act": 2,
+   "bg": "grotte",
+   "cast": [
+    "elias",
+    "viktor",
+    "anna",
+    "soren"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0071"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 10,
+     "note": "montagnes, neige, marche en file"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0072"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0073"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0074"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0075"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0076"
+    },
+    {
+     "kind": "beat",
+     "beat": "climb",
+     "seconds": 8,
+     "note": "ascension du glacier, crampons, corde"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0077"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0078"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0079"
+    },
+    {
+     "kind": "beat",
+     "beat": "climb",
+     "seconds": 7,
+     "note": "Elias glisse, Soren le rattrape"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0080"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0081"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0082"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 10,
+     "note": "la faille bleue s'ouvre dans la glace"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0083"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0084"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0085"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0086"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0087"
+    },
+    {
+     "kind": "beat",
+     "beat": "descent",
+     "seconds": 10,
+     "note": "descente dans la faille, corde, torches"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "title": "Les galeries rocheuses",
+   "act": 2,
+   "bg": "grotte",
+   "cast": [
+    "elias",
+    "viktor",
+    "anna",
+    "soren"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0088"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 10,
+     "note": "galerie rocheuse immense, torches minuscules"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0089"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0090"
+    },
+    {
+     "kind": "beat",
+     "beat": "walk",
+     "seconds": 8,
+     "note": "marche dans la galerie, ombres qui grandissent"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0091"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0092"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0093"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0094"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0095"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0096"
+    },
+    {
+     "kind": "beat",
+     "beat": "detail",
+     "seconds": 6,
+     "note": "empreintes à trois doigts dans la poussière"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0097"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0098"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0099"
+    },
+    {
+     "kind": "beat",
+     "beat": "detail",
+     "seconds": 6,
+     "note": "goutte qui tombe, écho interminable"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "title": "La cathédrale de cristaux",
+   "act": 2,
+   "bg": "cathedrale_cristaux",
+   "cast": [
+    "elias",
+    "viktor",
+    "anna",
+    "soren"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0100"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 12,
+     "note": "la cathédrale de cristaux se révèle"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0101"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0102"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0103"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0104"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0105"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0106"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 10,
+     "note": "traversée de la cathédrale, éclats qui flottent"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0107"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0108"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0109"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0110"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0111"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0112"
+    },
+    {
+     "kind": "beat",
+     "beat": "detail",
+     "seconds": 8,
+     "note": "le cœur de cristal pulse"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0113"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0114"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0115"
+    },
+    {
+     "kind": "beat",
+     "beat": "walk",
+     "seconds": 6,
+     "note": "ils passent sous la voûte, éclats lumineux"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "title": "La jungle préhistorique",
+   "act": 2,
+   "bg": "jungle",
+   "cast": [
+    "elias",
+    "viktor",
+    "anna",
+    "soren"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0116"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 9,
+     "note": "jungle souterraine, fougères géantes"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0117"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0118"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0119"
+    },
+    {
+     "kind": "beat",
+     "beat": "creature",
+     "seconds": 8,
+     "note": "une créature émerge des fougères"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0120"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0121"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0122"
+    },
+    {
+     "kind": "beat",
+     "beat": "action",
+     "seconds": 7,
+     "note": "Elias grimpe à la liane"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0123"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0124"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0125"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0126"
+    },
+    {
+     "kind": "beat",
+     "beat": "creature",
+     "seconds": 8,
+     "note": "la créature recule, disparaît dans la végétation"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0127"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0128"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0129"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0130"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0131"
+    },
+    {
+     "kind": "beat",
+     "beat": "walk",
+     "seconds": 7,
+     "note": "le groupe avance dans la jungle"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "title": "La forêt luminescente",
+   "act": 2,
+   "bg": "foret_lumineuse",
+   "cast": [
+    "elias",
+    "anna",
+    "viktor",
+    "soren"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0132"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 10,
+     "note": "forêt luminescente, spores qui flottent"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0133"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0134"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0135"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0136"
+    },
+    {
+     "kind": "beat",
+     "beat": "walk",
+     "seconds": 7,
+     "note": "traversée de la forêt luminescente"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0137"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0138"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0139"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0140"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 9,
+     "note": "le lac souterrain, reflets impossibles"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0141"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0142"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0143"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0144"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0145"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0146"
+    },
+    {
+     "kind": "beat",
+     "beat": "detail",
+     "seconds": 7,
+     "note": "reflet du lac, visages penchés"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "title": "L'océan intérieur",
+   "act": 2,
+   "bg": "ocean",
+   "cast": [
+    "elias",
+    "viktor",
+    "anna",
+    "soren"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0147"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 11,
+     "note": "l'océan intérieur, immense"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0148"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0149"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0150"
+    },
+    {
+     "kind": "beat",
+     "beat": "boat",
+     "seconds": 9,
+     "note": "la barque glisse sur l'eau noire"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0151"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0152"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0153"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0154"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0155"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0156"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0157"
+    },
+    {
+     "kind": "beat",
+     "beat": "boat",
+     "seconds": 8,
+     "note": "quelque chose passe sous la barque"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0158"
+    },
+    {
+     "kind": "beat",
+     "beat": "climb",
+     "seconds": 8,
+     "note": "escaliers taillés dans la falaise"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "title": "L'ancienne cité",
+   "act": 3,
+   "bg": "cite",
+   "cast": [
+    "elias",
+    "viktor",
+    "anna",
+    "soren"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0175"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 11,
+     "note": "la cité apparaît sur la falaise"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0176"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0177"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0178"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0179"
+    },
+    {
+     "kind": "beat",
+     "beat": "crowd",
+     "seconds": 9,
+     "note": "le peuple lumineux les entoure"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0180"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0181"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0182"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0183"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0184"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0185"
+    },
+    {
+     "kind": "beat",
+     "beat": "crowd",
+     "seconds": 8,
+     "note": "la vieille femme lumineuse s'avance"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0186"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0187"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0188"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0189"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0190"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0191"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0192"
+    },
+    {
+     "kind": "beat",
+     "beat": "detail",
+     "seconds": 8,
+     "note": "la clé dans la main de Viktor"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "title": "Les cavernes volcaniques",
+   "act": 3,
+   "bg": "volcan",
+   "cast": [
+    "elias",
+    "viktor",
+    "anna",
+    "soren"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0193"
+    },
+    {
+     "kind": "beat",
+     "beat": "volcano",
+     "seconds": 10,
+     "note": "la cité tremble, la lave monte"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0194"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0195"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0196"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0197"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0198"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0199"
+    },
+    {
+     "kind": "beat",
+     "beat": "run",
+     "seconds": 8,
+     "note": "course dans la cité qui s'effondre"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0200"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0201"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0202"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0203"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0204"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0205"
+    },
+    {
+     "kind": "beat",
+     "beat": "volcano",
+     "seconds": 9,
+     "note": "colonne de feu dans la cathédrale"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0206"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0207"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0208"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0209"
+    },
+    {
+     "kind": "beat",
+     "beat": "run",
+     "seconds": 7,
+     "note": "la porte s'ouvre, ils s'engouffrent"
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "title": "Le tunnel d'évacuation",
+   "act": 3,
+   "bg": "tunnel",
+   "cast": [
+    "elias",
+    "viktor",
+    "anna",
+    "soren"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0210"
+    },
+    {
+     "kind": "beat",
+     "beat": "run",
+     "seconds": 9,
+     "note": "course dans le tunnel, roche qui tombe"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0211"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0212"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0213"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0214"
+    },
+    {
+     "kind": "beat",
+     "beat": "run",
+     "seconds": 7,
+     "note": "roche qui s'effondre derrière eux"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0215"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0216"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0217"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0218"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0219"
+    },
+    {
+     "kind": "line",
+     "id": "SOR_0220"
+    },
+    {
+     "kind": "beat",
+     "beat": "cave",
+     "seconds": 8,
+     "note": "la lumière de la sortie grandit"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0221"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0222"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0223"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0224"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0225"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0226"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0227"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 10,
+     "note": "la neige islandaise, l'aube"
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "title": "Épilogue : Hambourg, 1890",
+   "act": 3,
+   "bg": "labo",
+   "cast": [
+    "elias",
+    "viktor",
+    "anna"
+   ],
+   "units": [
+    {
+     "kind": "line",
+     "id": "NAR_0159"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 9,
+     "note": "le laboratoire au matin, lumière neuve"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0160"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0161"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0162"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0163"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0164"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0165"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0166"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0167"
+    },
+    {
+     "kind": "line",
+     "id": "ANN_0168"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0169"
+    },
+    {
+     "kind": "line",
+     "id": "ELI_0170"
+    },
+    {
+     "kind": "line",
+     "id": "VIK_0171"
+    },
+    {
+     "kind": "beat",
+     "beat": "vista",
+     "seconds": 10,
+     "note": "port de Hambourg au crépuscule"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0172"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0173"
+    },
+    {
+     "kind": "line",
+     "id": "NAR_0174"
+    },
+    {
+     "kind": "beat",
+     "beat": "end",
+     "seconds": 8,
+     "note": "carton final"
+    }
+   ]
+  }
+ ]
+}

@@ -11,8 +11,11 @@ Usage :
 """
 import argparse, json, os, subprocess, sys, tempfile, glob
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PROJ = os.path.dirname(ROOT)
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# remonte jusqu'au dossier qui contient l'outillage téléchargé (tools/)
+PROJ = ROOT
+while not os.path.isdir(os.path.join(PROJ, "tools", "piper")) and os.path.dirname(PROJ) != PROJ:
+    PROJ = os.path.dirname(PROJ)
 PIPER = os.path.join(PROJ, "tools", "piper", "piper", "piper.exe")
 FF = os.path.join(PROJ, "tools", "ffmpeg", "ffmpeg-9.1-essentials_build", "bin", "ffmpeg.exe")
 VOICES = os.path.join(PROJ, "tools", "voices")
