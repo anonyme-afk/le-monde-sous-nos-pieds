@@ -144,8 +144,8 @@
       applyLayer(back.layers.near, cam, 1.0);
       animateAmbient(back.rootG, t);
 
-      // personnages du plan
-      const active = shot.chars || [];
+      // personnages du plan : identifiants ("elias") ou objets de mise en scène
+      const active = (shot.chars || []).map(c => typeof c === 'string' ? { id: c } : c);
       const activeIds = {};
       active.forEach(c => { activeIds[c.id] = c; });
       Object.keys(chars).forEach(id => {
@@ -160,12 +160,10 @@
         if (speaking && (base === 'idle' || base === 'talk')) state = 'talk';
         const mouth = speaking ? mouthAt(line, t, lipData, cd.lipDelay || 0) : 'X';
         const expr = speaking ? (line.emotion || cd.expression || 'neutral') : (cd.expression || 'neutral');
-        const sc = (cd.scale || 1) * (1 + (cam.z - 1) * 0.35);
-        const depth = cd.depth === undefined ? 0.8 : cd.depth;
-        const px = (cam.x - W / 2) * depth, py = (cam.y - H / 2) * depth;
-        const z = 1 + (cam.z - 1) * (0.35 + depth * 0.8);
-        const x = cd.x - px * 0.55, y = cd.y - py * 0.55;
-        c.refs.g.setAttribute('transform', `translate(${x.toFixed(2)} ${y.toFixed(2)}) scale(${(sc * z).toFixed(4)}) translate(${W / 2} ${H / 2}) scale(${(1 / z).toFixed(4)}) translate(${-W / 2} ${-H / 2})`);
+        if (cd.x !== undefined) {
+          const sc = (cd.scale || 1) * (1 + (cam.z - 1) * 0.35);
+          c.refs.g.setAttribute('transform', `translate(${cd.x} ${cd.y}) scale(${sc.toFixed(4)})`);
+        }
         c.refs.g.setAttribute('opacity', cd.opacity === undefined ? 1 : cd.opacity);
         c.update(t + (cd.animOffset || 0), state, { expression: expr, mouth, look: cd.look || 0, blink: undefined, headTilt: cd.headTilt || 0, emotion: expr });
       });

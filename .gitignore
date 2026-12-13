@@ -12,3 +12,8 @@ LE_MONDE_SOUS_NOS_PIEDS/exports/*.mkv
 __pycache__/
 LE_MONDE_SOUS_NOS_PIEDS/_chartest.html
 LE_MONDE_SOUS_NOS_PIEDS/_bgtest.html
+LE_MONDE_SOUS_NOS_PIEDS/build/
+LE_MONDE_SOUS_NOS_PIEDS/src/story/film_player.json
+LE_MONDE_SOUS_NOS_PIEDS/src/story/film_data.js
+LE_MONDE_SOUS_NOS_PIEDS/exports/FILM_FINAL.mp4
+LE_MONDE_SOUS_NOS_PIEDS/audio/mix/*.wav

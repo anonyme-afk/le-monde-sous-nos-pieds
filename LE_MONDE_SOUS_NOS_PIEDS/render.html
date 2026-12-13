@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Rendu - Le Monde Sous Nos Pieds</title>
+<style>html,body{margin:0;padding:0;background:#000;overflow:hidden}svg{display:block}</style>
+</head><body>
+<svg id="stage" width="1920" height="1080" viewBox="0 0 1920 1080"></svg>
+<script src="src/engine/backgrounds.js"></script>
+<script src="src/engine/character.js"></script>
+<script src="src/engine/engine.js"></script>
+<script src="src/engine/player.js"></script>
+<script src="src/story/film_data.js"></script>
+<script>
+window.__ready = false;
+(function(){
+  const film = window.LMSN_FILM;
+  window.__film = film;
+  window.__player = LMSN.Player.createPlayer(document.getElementById('stage'), film);
+  window.__renderFrame = function (i, fps) {
+    const t = i / (fps || film.fps);
+    window.__player.render(t);
+    return t;
+  };
+  window.__renderAt = function (t) { window.__player.render(t); return t; };
+  window.__ready = true;
+})();
+</script>
+</body></html>
