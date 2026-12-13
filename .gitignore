@@ -1,0 +1,11 @@
+# Téléchargements d'outils locaux (gras, réinstallables via setup.ps1)
+tools/_dl/
+tools/ffmpeg/
+tools/piper/
+tools/rhubarb/
+tools/voices/
+tools/tts_test/
+tools/pwtest/
+# Sorties de rendu intermédiaires
+LE_MONDE_SOUS_NOS_PIEDS/build/
+LE_MONDE_SOUS_NOS_PIEDS/exports/*.mkv
